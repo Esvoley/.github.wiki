@@ -6,5 +6,5 @@ Nuestro objetivo principal es promover la actitud de aprendizaje permanente con 
 “Cuidar de uno, eso es amor… Cuidar de muchos eso es Enfermería”
 
 Accede a:
-- [Figma] (Propuesta de diseño)
+- [Figma](https://www.figma.com/design/cHJTc0BV3vOWdVINu0Cjgs/EsVoley?node-id=0-1&t=qNuN2dmsCodFp3Qj-1) (Propuesta de diseño)
 - [Cotización]
