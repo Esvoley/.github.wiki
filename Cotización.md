@@ -1,33 +1,51 @@
 ![chico](https://github.com/user-attachments/assets/0a381571-8d95-44e5-8ba6-ba55814cf6f6)
 
-# Introducción
+# **PROYECTO: PLATAFORMA DIGITAL PARA LA ESCUELA DE VOLEIBOL**
 
-En un mundo donde la tecnología está transformando todas las áreas de nuestra vida diaria, la digitalización de procesos administrativos se ha vuelto fundamental para optimizar tiempo, recursos y ofrecer comodidad a los usuarios. Con este objetivo, el Instituto CEINCE, líder en la formación de profesionales en enfermería, busca implementar una solución digital innovadora que facilite el pago de mensualidades a través de códigos QR.
+## **1. Introducción**
+En la actualidad, la digitalización ha transformado la manera en que se accede a servicios deportivos y educativos. Con el objetivo de facilitar el acceso a clases de voleibol y optimizar la gestión de inscripciones y pagos, se propone la creación de una **plataforma digital** (app o página web) que permita a estudiantes y usuarios adquirir paquetes mensuales de clases y realizar pagos a través de **códigos QR únicos**.
 
-![467851301_882685167363007_5513323304879200846_n---copia](https://github.com/user-attachments/assets/92d12846-322a-4700-b633-810cb30bdeee)
+## **2. Objetivo General**
+Desarrollar una plataforma digital que permita a los usuarios inscribirse en la escuela de voleibol, seleccionar paquetes de clases y efectuar pagos de manera rápida y segura mediante un código QR único.
 
-La propuesta consiste en desarrollar sistema web complementario que permitan a los estudiantes gestionar sus pagos de manera rápida, segura y accesible desde cualquier lugar. Este sistema no solo mejorará la experiencia del usuario, sino que también reducirá las tareas administrativas relacionadas con el seguimiento de los pagos, brindando al instituto mayor eficiencia y control.
+## **3. Objetivos Específicos**
+- Diseñar una interfaz intuitiva y fácil de usar para la inscripción en los cursos.
+- Implementar un sistema de paquetes mensuales con diferentes planes según la frecuencia de las clases.
+- Integrar un método de pago digital mediante **código QR único**, vinculado a cuentas bancarias o billeteras electrónicas.
+- Ofrecer seguimiento del progreso del estudiante y recordatorios de pago y asistencia.
+- Garantizar la seguridad y privacidad de los datos de los usuarios.
 
-### Stack 1
+## **4. Público Objetivo**
+- Niños, jóvenes y adultos interesados en aprender o perfeccionar su técnica en voleibol.
+- Padres de familia que buscan actividades deportivas para sus hijos.
+- Equipos o grupos que desean entrenamientos especializados.
 
-|Stack|Bd|Backend|Frontend|
-|-|-|-|-|
-|#1| Postgrest| Java | React-native |
-|#2| MySql| Php | Laravel |
+## **5. Funcionalidades de la Plataforma**
 
-Sistema WEB de ventas con cobro automático y facturación.
+### **Para los usuarios (estudiantes o interesados)**
+✅ Registro y creación de perfil.
+✅ Selección de paquetes mensuales según niveles y horarios.
+✅ Pago rápido mediante un **QR único** generado para cada usuario.
+✅ Historial de pagos y asistencias.
+✅ Notificaciones y recordatorios de clases.
 
-La herramienta es un sistema integrado en el cual se puedan registrar las cuotas y pagar los servicios por `QR`.
-También al momento de hacer el pago se debe amortizar la cuota automáticamente y enviar la factura en inpuestos, al correo y al whatsApp del cliente.
+### **Para la administración (escuela de voleibol)**
+✅ Gestión de inscripciones y control de alumnos activos.
+✅ Creación y personalización de paquetes de clases.
+✅ Generación de códigos QR individuales para cobros.
+✅ Reportes financieros y de asistencia.
 
-## Integraciones
 
-- Registrar plan de pagos (Admin)
-- Reporte de cuotas pendientes y pagadas
-- Realizar el pago de las cuotas (Admin/Cliente)
-- Integración directa con el Banco Económico. 
+## **6. Beneficios del Proyecto**
+🎯 **Accesibilidad**: Facilita la inscripción y pago desde cualquier dispositivo.
+🎯 **Automatización**: Reduce la carga administrativa en la gestión de inscripciones y pagos.
+🎯 **Comodidad**: Permite a los usuarios gestionar sus pagos sin necesidad de acudir presencialmente.
+🎯 **Mayor captación de alumnos**: Expande el alcance de la escuela al ofrecer una plataforma digital.
 
-## Costos
+
+
+
+## **7. Costos
 
 |Servicio|Tiempo|Precio|
 |--------|------|------|
@@ -57,47 +75,11 @@ El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluy
 - Capacitación básica para el uso del sistema (si es necesario).  
 - Corrección de errores menores y ajustes finales.  
 
-## **Condiciones**  
-
-- Los precios y tiempos establecidos se mantendrán sin cambios, independientemente del lenguaje de programación elegido (Java, React Native, PHP, Laravel).
-- El proyecto no incluye integración con Siat.  
-- El monto deberá ser pagado de la siguiente manera:  
-  - **50% al inicio del proyecto.**  
-  - **50% al finalizar el desarrollo y tras la entrega satisfactoria.** 
-
-## Funciones del Sistema Web
-
-### 1. Gestión de estudiantes
-- Registro y actualización de datos personales de los estudiantes.
-- Consulta del estado financiero de cada estudiante (pagos realizados, cuotas pendientes, vencimientos).
-- Asignación de planes de pago personalizados.
-
-### 2. Generación de códigos QR para pagos
-- Creación automática de códigos QR únicos para cada mensualidad o cuota pendiente.
-
-### 3. Gestión de pagos
-- Registro y validación de pagos realizados por los estudiantes mediante el escaneo del código QR.
-- Notificaciones en tiempo real sobre pagos exitosos o rechazados.
-- Histórico de transacciones disponibles para los estudiantes y el administrador.
-
-### 4. Reportes financieros
-- Generación de reportes mensuales y anuales con el resumen de pagos, ingresos y deudas pendientes.
-- Filtros avanzados para analizar pagos por curso, período académico o plan de pago.
-
-### 5. Comunicación y notificaciones
-- Envío automático de recordatorios de pago antes de la fecha de vencimiento.
-- Notificaciones de confirmación de pago exitoso o alertas de cuotas vencidas.
-- Mensajes personalizados para resolver dudas relacionadas con el sistema financiero.
-
-### 6. Seguridad y acceso
-- Acceso seguro mediante roles de usuario (administradores, estudiantes, personal financiero).
-- Control de permisos para proteger la información confidencial de los estudiantes.
-- Copias de seguridad automáticas para evitar la pérdida de datos.
 
 
 ---
 
-## Vistas del Sitio Web
+## **8. Vistas del Sitio Web
 
 ### 1. Cargar
 ![image](https://github.com/user-attachments/assets/d5df707c-ec97-4a3a-97a9-58d6649bc86e)
@@ -116,5 +98,5 @@ El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluy
 
 ---
 
-## Impacto esperado
-Este sistema beneficiará tanto al instituto como a los estudiantes, garantizando una gestión financiera más eficiente y mejorando significativamente la experiencia del usuario al simplificar los procesos de pago. Además, permitirá a CEINCE mantener su compromiso con la innovación tecnológica y la excelencia académica, posicionándose como una institución moderna y adaptada a las necesidades actuales.
+## **9. Conclusión**
+La implementación de esta plataforma no solo modernizará la administración de la escuela de voleibol, sino que también brindará **una experiencia más ágil, segura y accesible** para los estudiantes y sus familias, promoviendo el deporte y mejorando la captación de nuevos alumnos.
