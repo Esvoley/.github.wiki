@@ -1,6 +1,6 @@
 ![chico](https://github.com/user-attachments/assets/0a381571-8d95-44e5-8ba6-ba55814cf6f6)
 
-# **PROYECTO: PLATAFORMA DIGITAL PARA LA ESCUELA DE VOLEIBOL**
+# **PROYECTO: PLATAFORMA DIGITAL PARA LA ESCUELA DE VOLEIBOL ESVOLEY**
 
 ## **1. Introducción**
 En la actualidad, la digitalización ha transformado la manera en que se accede a servicios deportivos y educativos. Con el objetivo de facilitar el acceso a clases de voleibol y optimizar la gestión de inscripciones y pagos, se propone la creación de una **plataforma digital** (app o página web) que permita a estudiantes y usuarios adquirir paquetes mensuales de clases y realizar pagos a través de **códigos QR únicos**.
