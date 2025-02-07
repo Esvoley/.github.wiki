@@ -1,4 +1,4 @@
-![logoOk 1](https://github.com/user-attachments/assets/7ea7e408-2f10-4476-9619-2fc515e0d5c2)
+![chico](https://github.com/user-attachments/assets/0a381571-8d95-44e5-8ba6-ba55814cf6f6)
 
 # Introducción
 
