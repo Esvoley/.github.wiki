@@ -8,3 +8,5 @@ Nuestro objetivo principal es promover la actitud de aprendizaje permanente con 
 Accede a:
 - [Figma](https://www.figma.com/design/cHJTc0BV3vOWdVINu0Cjgs/EsVoley?node-id=0-1&t=qNuN2dmsCodFp3Qj-1) (Propuesta de diseño)
 - [Cotización]
+
+![465644355_1106872504773474_5452991667795575936_n](https://github.com/user-attachments/assets/46536f21-5872-4a28-8475-9ea29ee241aa)
