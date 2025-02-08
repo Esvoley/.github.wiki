@@ -47,13 +47,13 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 
 ## **7. Costos
 
-**Página Web**
+Existen diferentes variables para definir el costo del proyecto.
 
-|Servicio|Tiempo|Precio|
-|--------|------|------|
-|Diseño |1 Semana|1.400,00 Bs.|
-|Desarrollo Web|1 Mes|4.200,00 Bs.|
-|Integración Qr|1 Mes|8.400,00 Bs.|
+|Descripcion   |Obervacion|Tiempo  | Precio     |
+|--------------|----------|--------|------------|
+|Diseño        |          |1 Semana|1.400,00 Bs.|
+|Desarrollo Web|          |1 Mes   |4.200,00 Bs.|
+|Integración Qr|          |1 Mes   |8.400,00 Bs.|
 
 El costo total será de **14.000,00 Bs.**  sin factura.
 
