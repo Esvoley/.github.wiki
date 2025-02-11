@@ -179,11 +179,11 @@ Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
 Sec4 | HOSTING |   |   |  
   | opt1 | Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
   | opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte
-  | ( solo requerido si eligio la opcion Sec3,opt2) |   |   |  
+  | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
   |   |   |   |  
 Sec5 | SOPORTE |   |   |  
   | opt1 | Soporte por horas | 25$/h |   |  
-  | ( solo requerido si eligio la opcion Sec4,opt2) |   |   |  
+  | ( solo requerido si eligió la opción Sec4,opt2) |   |   |  
 
 
 
