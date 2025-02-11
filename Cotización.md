@@ -49,65 +49,31 @@ Existen diferentes variables para definir el costo del proyecto.
 
 ### Propuesta 1
 
-|Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
-|--------------|----------|--------|------------|---------------|
-|Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
-|Desarrollo Web|Solo funciona en navegadores web |1 Mes   |Bs.3.000,00|               |
-|Desarrollo mobil+Web|Funciona en Ios, Android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
-|Integración Qr|Integramos su sistema con la pasarela de pagos del banco que guste.|1 Mes   |Bs.8.400,00|               |
-|Hosting       |          |Inmediato|            |  Bs.2.100,00|
 
-
-### Propuesta 2
-
-|Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
-|--------------|----------|--------|------------|---------------|
-|Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
-|Desarrollo Web|Solo funciona en navegadores web |1 Mes   |Bs.3.000,00|               |
-|Qr Servisofts |Esta es una integración con la pasarela de Servisofts.           |Inmediato|            |1%/transacción|
-|Hosting       |          |Inmediato|            |  Bs.2.100,00|
-
-
-### Propuesta 3
-
-|Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
-|--------------|----------|--------|------------|---------------|
-|Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que será aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
-|Desarrollo mobil+Web|]Funciona en Ios, Android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
-|Qr Servisofts |Esta es una integración con la pasarela de Servisofts.           |Inmediato|            |1%/transacción|
-|Hosting       |          |Inmediato|            |  Bs.2.100,00|
-
-### Propuesta 4
-
-|Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
-|--------------|----------|--------|------------|---------------|
-|Serp          |Usar el software Serp. La empresa Servisofts brinda un software online en las opciones de registro de venta de servicios por Qr. Es altamente personalizable. |Inmediato||Bs.2.000,00 |
-
-
-
-El costo total será de **14.000,00 Bs.**  sin factura.
-
-
-**App**
-
-|Servicio|Tiempo|Precio|
-|--------|------|------|
-|Diseño |1 Semana|1.400,00 Bs.|
-|Desarrollo Web|1 Mes|4.200,00 Bs.|
-|Integración Qr|1 Mes|8.400,00 Bs.|
-
-El costo total será de **14.000,00 Bs.**  sin factura.
-
-
-**SERP**
-
-|Servicio|Tiempo|Precio|
-|--------|------|------|
-|Diseño |1 Semana|1.400,00 Bs.|
-|Desarrollo Web|1 Mes|4.200,00 Bs.|
-|Integración Qr|1 Mes|8.400,00 Bs.|
-
-El costo total será de **14.000,00 Bs.**  sin factura.
+Sec1 | INTENGRACIÓN QR | Precio | Forma de pago |  
+-- | -- | -- | -- | --
+  | opt 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  
+  | opt 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco.
+  |   |   |   |  
+  |   |   |   |  
+Sec2 | APP ECOMERCE |   |   |  
+  | opt1 | Solo accesible desde página web | 5.000,00 BOB | Plan de pagos | Si se puede usar de teléfono y web. Pero no se puede instalar en el teléfono desde las tiendas.
+  | opt2 | Accesible desde web y tiendas Play Store y Apple Store. | 10.000,00 BOB | Plan de pagos | Se puede utilizar tanto desde la web como instalando la app desde las tiendas.
+  |   |   |   |  
+  |   |   |   |  
+Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
+  | opt1 | Utilizar el sistema SERP para gestionar los datos. | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
+  | opt2 | Utilizar un sistema propio para gestionar los datos. | 20.000,00 BOB | Plan de pagos | Se requiere hosting y soporte.
+  |   |   |   |  
+  |   |   |   |  
+Sec4 | HOSTING |   |   |  
+  | opt1 | Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
+  | opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte
+  | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
+  |   |   |   |  
+Sec5 | SOPORTE |   |   |  
+  | opt1 | Soporte por horas | 25$/h |   |  
+  | ( solo requerido si eligió la opción Sec4,opt2) |   |   |  
 
 
 
@@ -160,30 +126,6 @@ La implementación de esta plataforma no solo modernizará la administración de
 
 
 
-Sec1 | INTENGRACIÓN QR | Precio | Forma de pago |  
--- | -- | -- | -- | --
-  | opt 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  
-  | opt 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco.
-  |   |   |   |  
-  |   |   |   |  
-Sec2 | APP ECOMERCE |   |   |  
-  | opt1 | Solo accesible desde página web | 5.000,00 BOB | Plan de pagos | Si se puede usar de teléfono y web. Pero no se puede instalar en el teléfono desde las tiendas.
-  | opt2 | Accesible desde web y tiendas Play Store y Apple Store. | 10.000,00 BOB | Plan de pagos | Se puede utilizar tanto desde la web como instalando la app desde las tiendas.
-  |   |   |   |  
-  |   |   |   |  
-Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
-  | opt1 | Utilizar el sistema SERP para gestionar los datos. | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
-  | opt2 | Utilizar un sistema propio para gestionar los datos. | 20.000,00 BOB | Plan de pagos | Se requiere hosting y soporte.
-  |   |   |   |  
-  |   |   |   |  
-Sec4 | HOSTING |   |   |  
-  | opt1 | Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
-  | opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte
-  | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
-  |   |   |   |  
-Sec5 | SOPORTE |   |   |  
-  | opt1 | Soporte por horas | 25$/h |   |  
-  | ( solo requerido si eligió la opción Sec4,opt2) |   |   |  
 
 
 
