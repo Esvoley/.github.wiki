@@ -53,7 +53,7 @@ Existen diferentes variables para definir el costo del proyecto.
 |--------------|----------|--------|------------|---------------|
 |Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
 |Desarrollo Web|Solo funciona en navegadores web |1 Mes   |Bs.3.000,00|               |
-|Desarrollo mobil+Web|funciona en ios, android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
+|Desarrollo mobil+Web|Funciona en Ios, Android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
 |Integración Qr|Integramos su sistema con la pasarela de pagos del banco que guste.|1 Mes   |Bs.8.400,00|               |
 |Hosting       |          |Inmediato|            |  Bs.2.100,00|
 
@@ -64,7 +64,7 @@ Existen diferentes variables para definir el costo del proyecto.
 |--------------|----------|--------|------------|---------------|
 |Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
 |Desarrollo Web|Solo funciona en navegadores web |1 Mes   |Bs.3.000,00|               |
-|Qr Servisofts |Esta es una integración con la pasarela de servisofts.           |Inmediato|            |1%/transacción|
+|Qr Servisofts |Esta es una integración con la pasarela de Servisofts.           |Inmediato|            |1%/transacción|
 |Hosting       |          |Inmediato|            |  Bs.2.100,00|
 
 
@@ -73,7 +73,7 @@ Existen diferentes variables para definir el costo del proyecto.
 |Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
 |--------------|----------|--------|------------|---------------|
 |Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que será aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
-|Desarrollo mobil+Web|funciona en Ios, Android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
+|Desarrollo mobil+Web|]Funciona en Ios, Android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
 |Qr Servisofts |Esta es una integración con la pasarela de Servisofts.           |Inmediato|            |1%/transacción|
 |Hosting       |          |Inmediato|            |  Bs.2.100,00|
 
