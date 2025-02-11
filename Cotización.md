@@ -80,23 +80,22 @@ Sec5 | SOPORTE |   |   |  
 Si tienen observaciones o desean ajustar detalles, estamos a disposición para discutirlos.
 
 ## **Tiempo de Desarrollo**  
-El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluye:
+El proyecto será entregado en un plazo de **3 meses y 1 mes de pruebas**. Este tiempo incluye:
 
 ### **Primera Fase (2 semanas):**  
 - Análisis de requerimientos específicos del cliente.  
 - Configuración inicial y conexión al entorno de pruebas del Banco Económico.  
 - Desarrollo de las funcionalidades base del sistema.  
 
-### **Segunda Fase (3 semanas):**  
+### **Segunda Fase (10 semanas):**  
 - Integración de la API/SDK proporcionada por el banco.  
 - Diseño y desarrollo del front-end y back-end según lo requerido.  
 - Implementación de seguridad para las transacciones.  
 
-### **Tercera Fase (2 semanas):**  
+### **Tercera Fase (4 semanas):**  
 - Pruebas finales en entorno de producción.  
 - Capacitación básica para el uso del sistema (si es necesario).  
 - Corrección de errores menores y ajustes finales.  
-
 
 
 ---
