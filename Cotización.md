@@ -160,18 +160,18 @@ La implementación de esta plataforma no solo modernizará la administración de
 
 
 
-Sec1 | INTENGRACION QR | Precio | Forma de pago |  
+Sec1 | INTENGRACIÓN QR | Precio | Forma de pago |  
 -- | -- | -- | -- | --
-  | opt 1 | Integracion con pasarela servisofts | 1% mensual | Costo mensual |  
-  | opt 2 | Integracion directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunion con su acesor de integracion QR de su banco.
+  | opt 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  
+  | opt 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco.
   |   |   |   |  
   |   |   |   |  
 Sec2 | APP ECOMERCE |   |   |  
-  | opt1 | Solo accesible desde pagina web | 5.000,00 BOB | Plan de pagos | Si se puede usar de telefono y web. Pero no se puede instalar en el telefono desde las tiendas.
-  | opt2 | Accesible desde web y tiendas play store y apple store. | 10.000,00 BOB | Plan de pagos | Se puede usar tanto de la web.  como instalar la app de las tiendas.
+  | opt1 | Solo accesible desde página web | 5.000,00 BOB | Plan de pagos | Si se puede usar de teléfono y web. Pero no se puede instalar en el teléfono desde las tiendas.
+  | opt2 | Accesible desde web y tiendas Play Store y Apple Store. | 10.000,00 BOB | Plan de pagos | Se puede utilizar tanto desde la web como instalando la app desde las tiendas.
   |   |   |   |  
   |   |   |   |  
-Sec3 | PANEL DE AMINISTRACION |   |   |  
+Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
   | opt1 | Utilizar el sistema SERP para gestionar los datos. | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
   | opt2 | Utilizar un sistema propio para gestionar los datos. | 20.000,00 BOB | Plan de pagos | Se requiere hosting y soporte.
   |   |   |   |  
