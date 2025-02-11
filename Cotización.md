@@ -25,14 +25,14 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 - ✅ Registro y creación de perfil.
 - ✅ Selección de paquetes mensuales según niveles y horarios.
 - ✅ Pago rápido mediante un **QR único** generado para cada usuario.
-- ✅ Historial de pagos y asistencias.
+- ✅ Historial de pagos.
 - ✅ Notificaciones y recordatorios de clases.
 
 ### **Para la administración (escuela de voleibol)**
 - ✅ Gestión de inscripciones y control de alumnos activos.
 - ✅ Creación y personalización de paquetes de clases.
 - ✅ Generación de códigos QR individuales para cobros.
-- ✅ Reportes financieros y de asistencia.
+- ✅ Reportes financieros.
 
 
 ## **6. Beneficios del Proyecto**
