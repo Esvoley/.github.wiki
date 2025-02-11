@@ -12,7 +12,6 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 - Diseñar una interfaz intuitiva y fácil de usar para la inscripción en los cursos.
 - Implementar un sistema de paquetes mensuales con diferentes planes según la frecuencia de las clases.
 - Integrar un método de pago digital mediante **código QR único**, vinculado a cuentas bancarias o billeteras electrónicas.
-- Ofrecer seguimiento del progreso del estudiante y recordatorios de pago y asistencia.
 - Garantizar la seguridad y privacidad de los datos de los usuarios.
 
 ## **4. Público Objetivo**
