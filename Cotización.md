@@ -52,8 +52,8 @@ Existen diferentes variables para definir el costo del proyecto.
 
 Sec1 | INTENGRACIÓN QR | Precio | Forma de pago |  
 -- | -- | -- | -- | --
-  | OPCIÓN 1: Integración con pasarela servisofts | 1% mensual | Costo mensual |  |  
-  | OPCIÓN 2: Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco. | 
+ OPCIÓN 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  |  
+ OPCIÓN 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco. | 
   |   |   |   |  
   |   |   |   |  
 Sec2 | APP ECOMERCE |   |   |  
