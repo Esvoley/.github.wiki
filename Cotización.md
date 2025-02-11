@@ -42,8 +42,6 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 - 🎯 **Mayor captación de alumnos**: Expande el alcance de la escuela al ofrecer una plataforma digital.
 
 
-
-
 ## **7. Costos
 
 Existen diferentes variables para definir el costo del proyecto.
@@ -51,9 +49,9 @@ Existen diferentes variables para definir el costo del proyecto.
 
 ### Propuesta 1
 
-|Descripcion   |Obervacion|Tiempo  | Precio     | Costo mensual |
+|Descripción   |Observación|Tiempo  | Precio     | Costo mensual |
 |--------------|----------|--------|------------|---------------|
-|Diseño        |El equipo de diseno se encarga de realizar el diseno de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
+|Diseño        |El equipo de diseño se encarga de realizar el diseño de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|Bs.1.000,00|               |
 |Desarrollo Web|Solo funciona en navegadores web |1 Mes   |Bs.3.000,00|               |
 |Desarrollo mobil+Web|funciona en ios, android y en navegadores web.(No necesita el solo web)         |1 Mes   |Bs.5.500,00|               |
 |Integración Qr|Integramos su sistema con la pasarela de pagos del bango que guste.|1 Mes   |Bs.8.400,00|               |
