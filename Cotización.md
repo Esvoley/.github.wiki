@@ -156,3 +156,229 @@ El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluy
 
 ## **9. Conclusión**
 La implementación de esta plataforma no solo modernizará la administración de la escuela de voleibol, sino que también brindará **una experiencia más ágil, segura y accesible** para los estudiantes y sus familias, promoviendo el deporte y mejorando la captación de nuevos alumnos.
+
+
+
+
+Sec1 | INTENGRACION QR | Precio | Forma de pago |  
+-- | -- | -- | -- | --
+  | opt 1 | Integracion con pasarela servisofts | 1% mensual | Costo mensual |  
+  | opt 2 | Integracion directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunion con su acesor de integracion QR de su banco.
+  |   |   |   |  
+  |   |   |   |  
+Sec2 | APP ECOMERCE |   |   |  
+  | opt1 | Solo accesible desde pagina web | 5.000,00 BOB | Plan de pagos | Si se puede usar de telefono y web. Pero no se puede instalar en el telefono desde las tiendas.
+  | opt2 | Accesible desde web y tiendas play store y apple store. | 10.000,00 BOB | Plan de pagos | Se puede usar tanto de la web.  como instalar la app de las tiendas.
+  |   |   |   |  
+  |   |   |   |  
+Sec3 | PANEL DE AMINISTRACION |   |   |  
+  | opt1 | Utilizar el sistema SERP para gestionar los datos. | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
+  | opt2 | Utilizar un sistema propio para gestionar los datos. | 20.000,00 BOB | Plan de pagos | Se requiere hosting y soporte.
+  |   |   |   |  
+  |   |   |   |  
+Sec4 | HOSTING |   |   |  
+  | opt1 | Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
+  | opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte
+  | ( solo requerido si eligio la opcion Sec3,opt2) |   |   |  
+  |   |   |   |  
+Sec5 | SOPORTE |   |   |  
+  | opt1 | Soporte por horas | 25$/h |   |  
+  | ( solo requerido si eligio la opcion Sec4,opt2) |   |   |  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
