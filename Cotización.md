@@ -62,12 +62,12 @@ Sec2 | APP ECOMERCE |   |   |  
   |   |   |   |  
   |   |   |   |  
 Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
-  opt1| Utilizar el sistema SERP para gestionar los datos.| 2.300,00 BOB | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
+  opt1| Utilizar el sistema SERP para gestionar los datos.| 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte | 
   opt2|  Utilizar un sistema propio para gestionar los datos.| 20.000,00 BOB |  Plan de pagos |  Se requiere hosting y soporte.| Se requiere hosting y soporte.
   |   |   |   |  
   |   |   |   |  
 Sec4 | HOSTING |   |   |  
- opt1  | Servidores Servisofts| Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
+ opt1  | Servidores Servisofts|  3.000,00 BOB |Costo mensual | No requiere soporte | 
   opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte | 
   | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
   |   |   |   |  
