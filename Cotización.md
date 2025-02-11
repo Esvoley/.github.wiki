@@ -52,23 +52,23 @@ Existen diferentes variables para definir el costo del proyecto.
 
 Sec1 | INTENGRACIÓN QR | Precio | Forma de pago |  
 -- | -- | -- | -- | --
- OPT 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  |  
- OPT 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco. | 
+ Opt 1 | Integración con pasarela servisofts | 1% mensual | Costo mensual |  |  
+ Opt 2 | Integración directa cualquier banco | 8.200,00 BOB | Plan de pagos | Se requiere que el contratante nos comunique en una reunión con su asesor de integración QR de su banco. | 
   |   |   |   |  
   |   |   |   |  
 Sec2 | APP ECOMERCE |   |   |  
- OPT 1 | Solo accesible desde página web|5.000,00 BOB  | Plan de pagos | Si se puede usar de teléfono y web. Pero no se puede instalar en el teléfono desde las tiendas. | 
- OPT 2 | Accesible desde web y tiendas Play Store y Apple Store.|10.000,00 BOB |  Plan de pagos | Se puede utilizar tanto desde la web como instalando la app desde las tiendas. | 
+ Opt 1 | Solo accesible desde página web|5.000,00 BOB  | Plan de pagos | Si se puede usar de teléfono y web. Pero no se puede instalar en el teléfono desde las tiendas. | 
+ Opt 2 | Accesible desde web y tiendas Play Store y Apple Store.|10.000,00 BOB |  Plan de pagos | Se puede utilizar tanto desde la web como instalando la app desde las tiendas. | 
   |   |   |   |  
   |   |   |   |  
 Sec3 | PANEL DE AMINISTRACIÓN |   |   |  
-  | opt1 | Utilizar el sistema SERP para gestionar los datos. | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
-  | opt2 | Utilizar un sistema propio para gestionar los datos. | 20.000,00 BOB | Plan de pagos | Se requiere hosting y soporte.
+  opt1| Utilizar el sistema SERP para gestionar los datos.| 2.300,00 BOB | 2.300,00 BOB | Costo mensual | No requiere hosting ni soporte
+  opt2|  Utilizar un sistema propio para gestionar los datos.| 20.000,00 BOB |  Plan de pagos |  Se requiere hosting y soporte.| Se requiere hosting y soporte.
   |   |   |   |  
   |   |   |   |  
 Sec4 | HOSTING |   |   |  
-  | opt1 | Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
-  | opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte
+ opt1  | Servidores Servisofts| Servidores Servisofts | 3.000,00 BOB | Costo mensual | No requiere soporte
+  opt2 | servidores contratados por el cliente. | (COTIZAR) | (COTIZAR) | Requiere soporte | 
   | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
   |   |   |   |  
 Sec5 | SOPORTE |   |   |  
