@@ -36,10 +36,10 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 
 
 ## **6. Beneficios del Proyecto**
-🎯 **Accesibilidad**: Facilita la inscripción y pago desde cualquier dispositivo.
-🎯 **Automatización**: Reduce la carga administrativa en la gestión de inscripciones y pagos.
-🎯 **Comodidad**: Permite a los usuarios gestionar sus pagos sin necesidad de acudir presencialmente.
-🎯 **Mayor captación de alumnos**: Expande el alcance de la escuela al ofrecer una plataforma digital.
+- 🎯 **Accesibilidad**: Facilita la inscripción y pago desde cualquier dispositivo.
+- 🎯 **Automatización**: Reduce la carga administrativa en la gestión de inscripciones y pagos.
+- 🎯 **Comodidad**: Permite a los usuarios gestionar sus pagos sin necesidad de acudir presencialmente.
+- 🎯 **Mayor captación de alumnos**: Expande el alcance de la escuela al ofrecer una plataforma digital.
 
 
 
