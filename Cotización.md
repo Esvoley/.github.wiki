@@ -72,7 +72,7 @@ Sec4 | HOSTING |   |   |  
   | ( solo requerido si eligió la opción Sec3,opt2) |   |   |  
   |   |   |   |  
 Sec5 | SOPORTE |   |   |  
-  | opt1 | Soporte por horas | 25$/h |   |  
+ opt1  | Soporte por horas | 25$/h |  |   |  
   | ( solo requerido si eligió la opción Sec4,opt2) |   |   |  
 
 
