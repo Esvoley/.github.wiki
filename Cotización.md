@@ -49,11 +49,18 @@ Desarrollar una plataforma digital que permita a los usuarios inscribirse en la 
 
 Existen diferentes variables para definir el costo del proyecto.
 
-|Descripcion   |Obervacion|Tiempo  | Precio     |
-|--------------|----------|--------|------------|
-|Diseño        |          |1 Semana|1.400,00 Bs.|
-|Desarrollo Web|          |1 Mes   |4.200,00 Bs.|
-|Integración Qr|          |1 Mes   |8.400,00 Bs.|
+
+|Descripcion   |Obervacion|Tiempo  | Precio     | Costo mensual |
+|--------------|----------|--------|------------|---------------|
+|Diseño        |El equipo de diseno se encarga de realizar el diseno de toda la app en una maqueta, la misma que sera aprobada por el cliente antes de iniciar el desarrollo.|1 Semana|1.000,00 Bs.|               |
+|Desarrollo Web|          |1 Mes   |2.000,00 Bs.|               |
+|Desarrollo mobil         |1 Mes   |3.000,00 Bs.|               |
+|Integración Qr|          |1 Mes   |8.400,00 Bs.|               |
+|Hosting       |          |Inmediato|            |  2.100,00 Bs.|
+|Qr Servisofts |          |Inmediato|            |1%/transaccion|
+
+
+
 
 El costo total será de **14.000,00 Bs.**  sin factura.
 
